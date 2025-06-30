@@ -48,7 +48,7 @@ body{
 }
 
 .bg-repuestos{
-    background-color: var(--color-about-us);
+    background: linear-gradient(to top,var(--color-about-us) 50%, var(--color-services) 90%);
 }
 
 .bg-oscuro{
@@ -605,10 +605,19 @@ li{
 }
 
 
+
+.repuestos__info, #carouselRepuestos{
+    animation-name: animation__aparecer;
+    animation-fill-mode: both;
+    animation-timeline: view();
+    animation-range-start: cover 20%;
+    animation-range-end: cover 50%;
+}
+
 /*------------------------------------------------Slider------------------------------------------------------*/
 
 .slider{
-    width: 90vw;
+    width: 100vw;
     height: auto;
     margin: auto;
     overflow: hidden;
@@ -662,6 +671,12 @@ li{
 
 
 
+
+
+
+
+
+
 /*-------------------------------------footer----------------------------------*/
 
 .footer-brand{
@@ -671,3 +686,16 @@ li{
 .shadow{
     filter: drop-shadow(0 0 5px var(--color-body))
 }
+
+
+
+/*-------------------------------------about_us----------------------------------*/
+.SobreNosotros_aparecer, .Marcas_aparecer{
+    animation-name: animation__aparecer;
+    animation-fill-mode: both;
+    animation-timeline: view();
+    animation-range-start: cover 5%;
+    animation-range-end: cover 30%;
+}
+
+
