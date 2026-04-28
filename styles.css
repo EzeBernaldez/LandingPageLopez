@@ -87,7 +87,7 @@ li{
 /*<-------------------------------------- CARROUSEL PRINCIPAL ----------------------------------------->*/
 
 .carousel-item-h{
-    max-height: calc(100vh - 84px) ;
+    max-height: calc(100dvh - 84px) ;
 }
 
 .carousel-control-prev-icon, .carousel-control-next-icon{
@@ -518,19 +518,6 @@ li{
     }
   }
 
-@keyframes animation__aparecer__item__der {
-    from {
-        clip-path: inset(0 0 0 100%);
-        opacity: 0;
-    }
-    to {
-      clip-path: inset(0 0 0 0);
-      opacity: 1;
-    }
-  }
-
-
-
 @media screen and (max-width: 767px){
     .carousel__info-frente p{
         font-size: 16px;
@@ -589,11 +576,11 @@ li{
     transform: perspective(1000px) rotateY(180deg);
 }
 
-.card-flip:hover .card-front{
+.card-flip.flipped .card-front{
     transform: perspective(1000px) rotateY(180deg);
 }
 
-.card-flip:hover .card-back{
+.card-flip.flipped .card-back{
     transform: perspective(1000px) rotateY(360deg);
 }
 
@@ -602,6 +589,17 @@ li{
     width: 80%;
     margin: auto;
     height: 0.5rem;
+}
+
+.title__repuestos {
+    font-size: 24px;
+    color: #555;
+    margin-bottom: 0.5rem;
+}
+
+.subtitle__repuestos {
+    font-size: 18px;
+    color: #555;
 }
 
 
